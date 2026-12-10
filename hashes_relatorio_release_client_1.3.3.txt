@@ -1,0 +1,24 @@
+===============================================================
+ Relatorio Hash - client 1.3.3
+ Algoritmo de hash: SHA256
+===============================================================
+
+debug 32
+   clientconecta.dll : F97FB86E33714407CAC494FA69AF576D965BF9CD60E84A8ED30D12C1ED39EEF3
+   ClientConecta-WINx32_v1.3.3-debug.zip : 98DCE21A700ABD1CA5B29B5786CC298AD33C1F540734250761777047998EEE90
+
+release 32
+   clientconecta.dll : 6F749B443E741AFD0011D75617A39CB078DBDE2F7BC50D81E17E3442FB06D81B
+   ClientConecta-WINx32_v1.3.3.zip : 0FD65996BD526E0F68785FE47EFD9645E6716EFA3854376182B73E634BE1E57D
+
+debug 64
+   clientconecta.dll : CEECCD1368C563ECEF03E254C87ED6CD18BB49A9DEDD6D22A00D57205348BF00
+   ClientConecta-WINx64_v1.3.3-debug.zip : 1D1F88A0627DB384DCE5427A62F6417947ECAD14A13C91DAADD5374C60BF35CB
+
+release 64
+   clientconecta.dll : 6F08847DFB36A36D521AAF1FC609DBEA1B89C2AFDDABAF4B30F555FE7F8C24A5
+   ClientConecta-WINx64_v1.3.3.zip : 7ED9D4A19BA80455436F3A47F594C05E28EB7D7FC0139EFF9162FCBB5E52B57E
+
+===============================================================
+ Fim do relatorio
+===============================================================
